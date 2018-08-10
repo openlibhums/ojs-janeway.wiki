@@ -52,3 +52,72 @@ This is an example on an in_review request output:
   }
 ]
 ```
+
+This is an example for an article in editing:
+```
+[
+  {
+    "ojs_id": "3",
+    "title": "Editing Article",
+    "abstract": "This article is in editing.",
+    "section": "Articles",
+    "language": "en",
+    "date_submitted": "2018-08-10 12:42:27",
+    "keywords": "",
+    "manuscript_file_url": "http://localhost:8001/index.php/test/editor/downloadFile/3/3",
+    "review_file_url": "http://localhost:8001/index.php/test/editor/downloadFile/3/4",
+    "supp_files": [
+      
+    ],
+    "correspondence_author": "ajrbyers@gmail.com",
+    "authors": [
+      {
+        "first_name": "Andrew",
+        "last_name": "Byers",
+        "email": "ajrbyers@gmail.com",
+        "bio": "",
+        "affiliation": "",
+        "country": "GB"
+      }
+    ],
+    "reviews": [
+      
+    ],
+    "copyediting": {
+      "initial": {
+        "email": "ajrbyers@gmail.com",
+        "first_name": "ajrbyers",
+        "last_name": "",
+        "notified": "2018-08-10 16:11:34",
+        "underway": "2018-08-10 16:11:43",
+        "complete": "2018-08-10 16:11:59",
+        "file": "http://localhost:8001/index.php/test/editor/downloadFile/3/8"
+      },
+      "author": {
+        "notified": "2018-08-10 16:12:12",
+        "underway": "2018-08-10 16:12:21",
+        "complete": "2018-08-10 16:12:33",
+        "file": "http://localhost:8001/index.php/test/editor/downloadFile/3/9"
+      },
+      "final": {
+        "notified": "2018-08-10 16:12:40",
+        "underway": "2018-08-10 16:12:46",
+        "complete": "2018-08-10 16:12:58",
+        "file": "http://localhost:8001/index.php/test/editor/downloadFile/3/10"
+      }
+    },
+    "layout": {
+      "notified": "2018-08-10 16:13:11",
+      "underway": "2018-08-10 16:13:17",
+      "complete": "2018-08-10 16:13:25",
+      "email": "ajrbyers@gmail.com",
+      "galleys": [
+        {
+          "label": "PDF",
+          "file": "http://localhost:8001/index.php/test/editor/downloadFile/3/12"
+        }
+      ]
+    }
+  }
+]
+```
