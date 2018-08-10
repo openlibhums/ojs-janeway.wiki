@@ -121,3 +121,58 @@ This is an example for an article in editing:
   }
 ]
 ```
+
+Published article sample:
+```
+[
+  {
+    "ojs_id": "2",
+    "title": "Published Article",
+    "abstract": "This article has been published.",
+    "section": "Articles",
+    "language": "en",
+    "date_submitted": "2018-08-10 12:45:06",
+    "keywords": "",
+    "manuscript_file_url": "http://localhost:8001/index.php/test/editor/downloadFile/2/5",
+    "review_file_url": "http://localhost:8001/index.php/test/editor/downloadFile/2/7",
+    "supp_files": [
+      {
+        "url": "http://localhost:8001/index.php/test/article/downloadSuppFile/2/1",
+        "title": "Untitled"
+      }
+    ],
+    "correspondence_author": "ajrbyers@gmail.com",
+    "authors": [
+      {
+        "first_name": "Andrew",
+        "last_name": "Byers",
+        "email": "ajrbyers@gmail.com",
+        "bio": "",
+        "affiliation": "sdfsdfsdf",
+        "country": "GB"
+      }
+    ],
+    "reviews": [
+      
+    ],
+    "layout": {
+      "notified": "",
+      "underway": "",
+      "complete": "",
+      "galleys": [
+        {
+          "label": "PDF",
+          "file": "http://localhost:8001/index.php/test/editor/downloadFile/2/14"
+        }
+      ]
+    },
+    "publication": {
+      "issue_title": "Test Issue",
+      "issue_volume": "1",
+      "issue_number": "1",
+      "issue_year": "2018",
+      "date_published": "2018-08-07 00:00:00"
+    }
+  }
+]
+```
